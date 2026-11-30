@@ -1988,8 +1988,8 @@
 
             [POINT_10]
                name = 'Lowestoft'
-               x = 3.188969211888384
-               y = 1.75
+               x = 1.75
+               y = 52.4667
                z = -48.07051038742063
                layer = 1
             EndSect  // POINT_10
