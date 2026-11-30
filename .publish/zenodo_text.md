@@ -13,10 +13,16 @@ Files:
 * **MIKE21HD-SouthernNorthSea-output.zip**: 2-years model result files `Area.dfsu` and `Points.dfs0` (~4 GB).
 * **MIKE21HD-SouthernNorthSea-input.zip**: wind input data for the model(~0.5 GB).
 
+## Changes in v2
+
+* **Corrected boundary data.** The North and South boundary files (`IJV_BC_North_downsampled.dfs1`, `IJV_BC_South_downsampled.dfs1`) were built by joining separate 2022 and 2023 files. In v1, this join put wrongly concatenated the spin-up period of 2023 instead, resulting values close to zero around 24–25 December 2022, where the two files overlap. The files have been rebuilt so that the overlapping time steps come from the 2022 file.
+* **New simulation results.** The model has been re-run with the corrected boundary data using MIKE 2027. All model results (`Area.dfsu`, `Points.dfs0`, and the extract in `output_sample/`) have been replaced.
+* **Observation data reorganised.** Observations are now stored as one `.dfs0` file per station, and a single `stations.csv` file lists all stations. `requirements.txt` has moved to the repository root.
+
 
 ## DOI
 
-10.5281/zenodo.14929387
+10.5281/zenodo.24684155
 
 ## Contributors
 
@@ -25,7 +31,7 @@ Files:
 
 ## Publication date
 
-2025-03-31
+2026-01-04
 
 ## Funding
 
