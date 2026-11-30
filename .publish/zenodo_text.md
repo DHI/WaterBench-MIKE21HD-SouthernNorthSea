@@ -15,7 +15,7 @@ Files:
 
 ## Changes in v2
 
-* **Corrected boundary data.** The North and South boundary files (`IJV_BC_North_downsampled.dfs1`, `IJV_BC_South_downsampled.dfs1`) were built by joining separate 2022 and 2023 files. In v1, this join put wrongly concatenated the spin-up period of 2023 instead, resulting values close to zero around 24–25 December 2022, where the two files overlap. The files have been rebuilt so that the overlapping time steps come from the 2022 file.
+* **Corrected boundary data.** The North and South boundary files (`IJV_BC_North_downsampled.dfs1`, `IJV_BC_South_downsampled.dfs1`) were built by joining separate 2022 and 2023 files. This put wrongly concatenated the spin-up period of 2023 instead, resulting values close to zero around 24–25 December 2022, where the two files overlap. In v2, the files have been rebuilt so that the overlapping time steps come from the 2022 file.
 * **New simulation results.** The model has been re-run with the corrected boundary data using MIKE 2027. All model results (`Area.dfsu`, `Points.dfs0`, and the extract in `output_sample/`) have been replaced.
 * **Observation data reorganised.** Observations are now stored as one `.dfs0` file per station, and a single `stations.csv` file lists all stations. `requirements.txt` has moved to the repository root.
 
