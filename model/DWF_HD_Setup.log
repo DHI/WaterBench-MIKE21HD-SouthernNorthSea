@@ -1,10 +1,10 @@
-// Created    : 2026-11-30 12:15:08
+// Created    : 2026-11-30 15:05:17
 // Executable : /teamspace/studios/this_studio/MIKE/bin/FemEngineHDGPU
 // Version    : 25.0.3.15317
 
 
 ======================= Computing Environment ========================
-  Local machine name              : job-01m8p53ghjdb6k9jmcjnaz18q0
+  Local machine name              : job-01m8petzhga23ew5k8ekrysrxp
   Number of subdomains            : 1
   Local subdomain id              : -1
   Specified threads per subdomain : 2
@@ -628,8 +628,8 @@ Target: FemEngineHD
 
         Section: POINT_10 --------------------------------------------
             name : Lowestoft
-            x : 3.188969
-            y : 1.75
+            x : 1.75
+            y : 52.4667
 
 
 ====================== Point Output Information ======================
@@ -645,10 +645,8 @@ Target: FemEngineHD
      2305       1      2.94380403     53.82324982    -43.98287784
       184       1      1.31666990     51.11669900     -8.10449219
       526       1      1.29999995     52.93330000     -3.32595877
-        0
+     6885       1      1.75000000     52.46670000     -5.61463861
 ======================================================================
-
-Warning: Only 9 points inside domain
 
 
 ======================== COMPUTATION STARTED =========================
@@ -705,6 +703,7 @@ Warning: Only 9 points inside domain
   J61: Surface elevati Surface Elevation     -1.255439     2.2029 meter
   Dover: Surface eleva Surface Elevation     -3.380304   3.890743 meter
   Cromer: Surface elev Surface Elevation     -2.462561   2.770835 meter
+  Lowestoft: Surface e Surface Elevation     -1.640611   2.125897 meter
   NWA: U velocity      u-velocity component  -0.421329    0.70843 meter/sec
   IJVA: U velocity     u-velocity component  -0.331245   0.455989 meter/sec
   DDW1A: U velocity    u-velocity component  -0.490715   0.716813 meter/sec
@@ -714,6 +713,7 @@ Warning: Only 9 points inside domain
   J61: U velocity      u-velocity component  -0.367128   0.618827 meter/sec
   Dover: U velocity    u-velocity component  -0.991483   1.277922 meter/sec
   Cromer: U velocity   u-velocity component  -0.671562    0.85094 meter/sec
+  Lowestoft: U velocit u-velocity component  -0.086552   0.103285 meter/sec
   NWA: V velocity      v-velocity component  -0.759083   0.665923 meter/sec
   IJVA: V velocity     v-velocity component  -0.626332   0.748402 meter/sec
   DDW1A: V velocity    v-velocity component  -0.173362   0.360101 meter/sec
@@ -723,6 +723,7 @@ Warning: Only 9 points inside domain
   J61: V velocity      v-velocity component  -0.570327   0.474229 meter/sec
   Dover: V velocity    v-velocity component  -0.819239   0.937951 meter/sec
   Cromer: V velocity   v-velocity component  -0.430971   0.349736 meter/sec
+  Lowestoft: V velocit v-velocity component  -0.881234   0.855724 meter/sec
 ----------------------------------------------------------------------
  
 ======================================================================
@@ -744,13 +745,13 @@ Warning: Only 9 points inside domain
   ------------------------------------------------------------------
   Task                                              Elapsed time (s)
   ------------------------------------------------------------------
-  Hydrodynamic Module                                    1033.31
-    Flow calculations                                    1031.60
-      Update forcings                                      85.49
-      Solve Shallow Water eq.                             537.67
-      Other calculation                                   408.44
+  Hydrodynamic Module                                    1029.15
+    Flow calculations                                    1027.42
+      Update forcings                                      81.48
+      Solve Shallow Water eq.                             533.15
+      Other calculation                                   412.78
   ------------------------------------------------------------------
-  Total                                                  1033.31
+  Total                                                  1029.15
   ------------------------------------------------------------------
 ======================================================================
 
@@ -759,25 +760,25 @@ Warning: Only 9 points inside domain
   ------------------------------------------------------------------
   Task                                              Elapsed time (s)
   ------------------------------------------------------------------
-  Hydrodynamic Module                                     941.87
-    Flow calculations                                     941.87
-      Calculate time step                                 113.69
-      Calculate forcing/property                          230.63
+  Hydrodynamic Module                                     942.73
+    Flow calculations                                     942.73
+      Calculate time step                                 114.10
+      Calculate forcing/property                          231.55
       Calculate gradients                                   0.00
-      Calculate flux                                      168.50
-      Calculate new solution                              195.25
+      Calculate flux                                      164.69
+      Calculate new solution                              196.97
       Correct flood and dry                                 0.00
-      Calculate (additional)                              171.33
-      Check flood and dry                                  30.39
-      Additional calculations                              32.07
+      Calculate (additional)                              169.10
+      Check flood and dry                                  32.09
+      Additional calculations                              34.24
 
-  Data Exchange                                            37.42
-    Copy data to GPU                                       32.95
-    Extract data from GPU                                   4.47
+  Data Exchange                                            35.40
+    Copy data to GPU                                       31.03
+    Extract data from GPU                                   4.37
     Extract/insert halo data                                0.00
     Exchange halo data                                      0.00
   ------------------------------------------------------------------
-  Total                                                   979.30
+  Total                                                   978.14
   ------------------------------------------------------------------
 ======================================================================
 
@@ -786,18 +787,18 @@ Warning: Only 9 points inside domain
   ------------------------------------------------------------------
   Task                              CPU time (s)    Elapsed time (s)
   ------------------------------------------------------------------
-  Pre-processing                        0.68                1.67
-  Calculation                        2069.93             1033.90
-  License check                         8.03                3.53
-  Post-processing                      45.06               23.09
+  Pre-processing                        0.61                1.64
+  Calculation                        2060.74             1029.65
+  License check                         6.62                2.74
+  Post-processing                      42.62               21.87
   ------------------------------------------------------------------
-  Total                              2126.85             1064.46
+  Total                              2113.52             1057.86
   ------------------------------------------------------------------
 ======================================================================
 
 
 ============================ Memory Usage ============================
-  Peak memory usage CPU (MB)                             8229.89
+  Peak memory usage CPU (MB)                             8167.90
   Peak memory usage GPU (MB)                                5.62
 ======================================================================
 
@@ -809,6 +810,6 @@ Warning: Only 9 points inside domain
   Double precision GPU calculations
 ======================================================================
  
-  Number of warnings: 1
+  Number of warnings: 0
  
   Normal run completion
