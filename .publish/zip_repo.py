@@ -13,7 +13,7 @@ def zip_repo():
             if (
                 not any([fn.startswith(x) for x in [".", "__", "output\\"]])
                 and "__" not in fn
-                and "." in fn
+                and os.path.isfile(fn)
                 and fn != os.path.join("input", "wind.dfs2")
             ):
                 z.write(fn)
