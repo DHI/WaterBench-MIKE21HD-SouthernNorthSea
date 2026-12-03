@@ -5,4 +5,4 @@ A one-week extract (2023-01-01 to 2023-01-08) of the model results, so that the 
 - `Area.dfsu`: surface elevation and u/v current velocity in the full domain.
 - `Points.dfs0`: the same variables at the observation stations.
 
-The full two-year results (2022-2023) are on [Zenodo](https://doi.org/10.5281/zenodo.14929387) (`MIKE21HD-SouthernNorthSea-output.zip`). The extract is made by `.preprocessing/subset_modelresult.ipynb`.
+The full two-year results (2022-2023) are on [Zenodo](https://doi.org/10.5281/zenodo.24684155) (`MIKE21HD-SouthernNorthSea-output.zip`). The extract is made by `.preprocessing/subset_modelresult.ipynb`.
